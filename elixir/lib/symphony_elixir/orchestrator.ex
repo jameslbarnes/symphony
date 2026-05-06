@@ -237,6 +237,18 @@ defmodule SymphonyElixir.Orchestrator do
         Logger.error("Linear project slug missing in WORKFLOW.md")
         state
 
+      {:error, :missing_github_token} ->
+        Logger.error("GitHub token missing in WORKFLOW.md")
+        state
+
+      {:error, :missing_github_owner} ->
+        Logger.error("GitHub owner missing in WORKFLOW.md")
+        state
+
+      {:error, :missing_github_repo} ->
+        Logger.error("GitHub repo missing in WORKFLOW.md")
+        state
+
       {:error, :missing_tracker_kind} ->
         Logger.error("Tracker kind missing in WORKFLOW.md")
 

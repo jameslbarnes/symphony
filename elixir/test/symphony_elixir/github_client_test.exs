@@ -76,6 +76,7 @@ defmodule SymphonyElixir.GithubClientTest do
       assert settings.tracker.repo == "easel-agent-sdk"
       assert settings.tracker.api_key == "gh-test-token"
       assert settings.tracker.endpoint == "https://api.github.com"
+      assert Config.validate!() == :ok
       assert Tracker.adapter() == SymphonyElixir.Github.Adapter
     after
       restore_env("GITHUB_TOKEN", old_token)
