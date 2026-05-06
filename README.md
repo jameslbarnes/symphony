@@ -1,5 +1,9 @@
 # Symphony
 
+This fork adds an implementation-defined GitHub Issues tracker adapter for
+`tracker.kind: github`, so Symphony can run issue-driven work from GitHub
+repositories in addition to the upstream Linear workflow.
+
 Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage
 work instead of supervising coding agents.
 
