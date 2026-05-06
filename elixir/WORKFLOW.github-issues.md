@@ -18,6 +18,7 @@ agent:
   max_turns: 12
 codex:
   command: codex app-server
+  approval_policy: never
 ---
 
 You are implementing GitHub issue {{ issue.identifier }} in the
